@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Career timeline</title>
+  <desc id="d">2010 System Administrator at NPK Iskra; 2014 Unix System Administrator at Roma, Ltd; 2017 Linux System Administrator at AMgrade; 2018 Linux Administrator at Powercode; 2021 Linux System Administrator at TrafficTerminal; 2022 Senior DevOps / SRE, Team Lead at a B2B SaaS company, and part-time DevOps Engineer at a web development studio</desc>
+  <style>
+    .sans { font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .year { font-size: 15px; font-weight: 700; fill: #0e5a6b; }
+    .role { font-size: 15px; font-weight: 600; fill: #1d2329; }
+    .org  { font-size: 14px; fill: #5b6670; }
+    @media (prefers-color-scheme: dark) {
+      .year { fill: #5fd3c6; }
+      .role { fill: #e6edf3; }
+      .org  { fill: #9aa7b0; }
+      .track { stroke: #30414a; }
+      .dot { stroke: #0d1117; }
+    }
+  </style>
+  <g class="sans">
+    <line class="track" x1="70" y1="150" x2="1130" y2="150" stroke="#d6dde2" stroke-width="4" stroke-linecap="round"/>
+    <rect x="785" y="146" width="345" height="8" rx="4" fill="#0e9aa7"/>
+
+    <g transform="translate(90,150)">
+      <circle class="dot" r="10" fill="#7fa8b2" stroke="#ffffff" stroke-width="3"/>
+      <text class="year" y="-58">2010</text>
+      <text class="role" y="-36">System Administrator</text>
+      <text class="org" y="-16">NPK Iskra</text>
+    </g>
+    <g transform="translate(270,150)">
+      <circle class="dot" r="10" fill="#7fa8b2" stroke="#ffffff" stroke-width="3"/>
+      <text class="year" y="38">2014</text>
+      <text class="role" y="60">Unix System Administrator</text>
+      <text class="org" y="80">Roma, Ltd</text>
+    </g>
+    <g transform="translate(450,150)">
+      <circle class="dot" r="10" fill="#5a98a6" stroke="#ffffff" stroke-width="3"/>
+      <text class="year" y="-58">2017</text>
+      <text class="role" y="-36">Linux System Administrator</text>
+      <text class="org" y="-16">AMgrade</text>
+    </g>
+    <g transform="translate(560,150)">
+      <circle class="dot" r="10" fill="#3f8a99" stroke="#ffffff" stroke-width="3"/>
+      <text class="year" y="38">2018</text>
+      <text class="role" y="60">Linux Administrator</text>
+      <text class="org" y="80">Powercode</text>
+    </g>
+    <g transform="translate(700,150)">
+      <circle class="dot" r="10" fill="#267b8b" stroke="#ffffff" stroke-width="3"/>
+      <text class="year" y="-58">2021</text>
+      <text class="role" y="-36">Linux System Administrator</text>
+      <text class="org" y="-16">TrafficTerminal</text>
+    </g>
+    <g transform="translate(800,150)">
+      <circle class="dot" r="13" fill="#0e9aa7" stroke="#ffffff" stroke-width="3"/>
+      <text class="year" y="38">2022 → now</text>
+      <text class="role" y="60">Senior DevOps / SRE · Team Lead</text>
+      <text class="org" y="80">B2B SaaS company</text>
+      <text class="role" y="110">DevOps Engineer, part time</text>
+      <text class="org" y="130">Web development studio</text>
+    </g>
+  </g>
+</svg>

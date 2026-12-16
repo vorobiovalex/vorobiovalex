@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-labelledby="tt td">
+  <title id="tt">Terminal session</title>
+  <desc id="td">An animated terminal: a Flux reconcile, a Kubernetes rollout, a Terraform plan and a new incident report. Example output, not taken from a real system.</desc>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="0.5" stop-color="#60a5fa"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+    <style>
+      text { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 15px; white-space: pre; }
+      .l0{clip-path:inset(0 100% 0 0);animation:k0 19.0s linear infinite}@keyframes k0{0%,3.16%{clip-path:inset(0 100% 0 0)}11.82%,94.74%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 0 0 0);opacity:0}}.l1{opacity:0;animation:k1 19.0s linear infinite}@keyframes k1{0%,14.45%{opacity:0}15.05%,94.74%{opacity:1}100%{opacity:0}}.l2{opacity:0;animation:k2 19.0s linear infinite}@keyframes k2{0%,16.29%{opacity:0}16.89%,94.74%{opacity:1}100%{opacity:0}}.l3{opacity:0;animation:k3 19.0s linear infinite}@keyframes k3{0%,18.13%{opacity:0}18.73%,94.74%{opacity:1}100%{opacity:0}}.l4{clip-path:inset(0 100% 0 0);animation:k4 19.0s linear infinite}@keyframes k4{0%,19.97%{clip-path:inset(0 100% 0 0)}28.63%,94.74%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 0 0 0);opacity:0}}.l5{opacity:0;animation:k5 19.0s linear infinite}@keyframes k5{0%,31.26%{opacity:0}31.86%,94.74%{opacity:1}100%{opacity:0}}.l6{opacity:0;animation:k6 19.0s linear infinite}@keyframes k6{0%,33.11%{opacity:0}33.71%,94.74%{opacity:1}100%{opacity:0}}.l7{clip-path:inset(0 100% 0 0);animation:k7 19.0s linear infinite}@keyframes k7{0%,34.95%{clip-path:inset(0 100% 0 0)}39.74%,94.74%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 0 0 0);opacity:0}}.l8{opacity:0;animation:k8 19.0s linear infinite}@keyframes k8{0%,42.37%{opacity:0}42.97%,94.74%{opacity:1}100%{opacity:0}}.l9{clip-path:inset(0 100% 0 0);animation:k9 19.0s linear infinite}@keyframes k9{0%,44.21%{clip-path:inset(0 100% 0 0)}54.16%,94.74%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 0 0 0);opacity:0}}.l10{opacity:0;animation:k10 19.0s linear infinite}@keyframes k10{0%,56.79%{opacity:0}57.39%,94.74%{opacity:1}100%{opacity:0}}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="998" height="378" rx="14" fill="#0b1020" stroke="url(#edge)" stroke-width="2"/>
+  <path d="M1 15a14 14 0 0 1 14-14h970a14 14 0 0 1 14 14v19H1z" fill="#151b2e"/>
+  <circle cx="24" cy="18" r="6" fill="#f87171"/><circle cx="44" cy="18" r="6" fill="#fbbf24"/><circle cx="64" cy="18" r="6" fill="#4ade80"/>
+  <text x="500.0" y="23" text-anchor="middle" fill="#64748b" style="font-size:13px">alex@ops: ~</text>
+    <g class="l0"><text x="28" y="64"><tspan fill="#2dd4bf">alex@ops</tspan><tspan fill="#64748b">:</tspan><tspan fill="#60a5fa">~</tspan><tspan fill="#94a3b8">$ </tspan><tspan fill="#f1f5f9">flux reconcile kustomization apps --with-source</tspan></text></g>
+  <text class="l1" x="28" y="90" fill="#93c5fd">► annotating GitRepository flux-system</text>
+  <text class="l2" x="28" y="116" fill="#4ade80">✔ fetched revision main@sha1:3f9c2a1</text>
+  <text class="l3" x="28" y="142" fill="#4ade80">✔ applied revision main@sha1:3f9c2a1</text>
+  <g class="l4"><text x="28" y="168"><tspan fill="#2dd4bf">alex@ops</tspan><tspan fill="#64748b">:</tspan><tspan fill="#60a5fa">~</tspan><tspan fill="#94a3b8">$ </tspan><tspan fill="#f1f5f9">kubectl rollout status deploy/api -n production</tspan></text></g>
+  <text class="l5" x="28" y="194" fill="#cbd5e1">Waiting for deployment &quot;api&quot; rollout to finish: 2 of 3 updated replicas are available...</text>
+  <text class="l6" x="28" y="220" fill="#4ade80">deployment &quot;api&quot; successfully rolled out</text>
+  <g class="l7"><text x="28" y="246"><tspan fill="#2dd4bf">alex@ops</tspan><tspan fill="#64748b">:</tspan><tspan fill="#60a5fa">~</tspan><tspan fill="#94a3b8">$ </tspan><tspan fill="#f1f5f9">terraform plan -out=tfplan</tspan></text></g>
+  <text class="l8" x="28" y="272" fill="#fcd34d">Plan: 2 to add, 1 to change, 0 to destroy.</text>
+  <g class="l9"><text x="28" y="298"><tspan fill="#2dd4bf">alex@ops</tspan><tspan fill="#64748b">:</tspan><tspan fill="#60a5fa">~</tspan><tspan fill="#94a3b8">$ </tspan><tspan fill="#f1f5f9">postmortem new --sev 2 &quot;disk pressure on worker nodes&quot;</tspan></text></g>
+  <text class="l10" x="28" y="324" fill="#d8b4fe">created incidents/2026-12-16-disk-pressure.md  root cause: required</text>
+</svg>

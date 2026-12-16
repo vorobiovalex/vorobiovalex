@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490" role="img" aria-labelledby="pt pd">
+  <title id="pt">How I build platforms</title>
+  <desc id="pd">Delivery path: Git with pull request review, CI that builds, tests and scans, a registry of versioned images, GitOps that reconciles from Git, Kubernetes in several regions. Around it: edge with CDN, WAF and TLS; observability with metrics, logs and alerts; data with replicas and backups; secrets in a secret store with rotation; incidents with on-call, write-ups and root cause.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1a1238"/></linearGradient>
+    <linearGradient id="rainbow" gradientUnits="userSpaceOnUse" x1="48" y1="0" x2="1152" y2="0"><stop offset="0" stop-color="#fbbf24"/><stop offset="0.25" stop-color="#fb923c"/><stop offset="0.5" stop-color="#4ade80"/><stop offset="0.75" stop-color="#f87171"/><stop offset="1" stop-color="#a3e635"/></linearGradient>
+    <style>
+      .h { font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #f8fafc; }
+      .s { font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 14px; fill: #cbd5e1; }
+      .lbl { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 14px; letter-spacing: 1.5px; fill: #94a3b8; }
+      .flow { stroke-width: 3; stroke-dasharray: 7 7; animation: dash 1.2s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -14; } }
+    </style>
+  </defs>
+  <rect width="1200" height="490" rx="18" fill="url(#bg)"/>
+  <text x="48" y="62" class="lbl">DELIVERY: EVERY CHANGE GOES THROUGH GIT</text>
+  <text x="48" y="460" class="lbl">AROUND IT: WHAT KEEPS PRODUCTION BORING</text>
+    <g transform="translate(48,96)"><rect width="192" height="92" rx="14" fill="#2dd4bf" fill-opacity="0.12" stroke="#2dd4bf" stroke-width="2"/><circle cx="24" cy="31" r="6" fill="#2dd4bf"/><text x="38" y="38" class="h">Git</text><text x="18" y="66" class="s">pull request, review</text></g>
+  <line x1="246" y1="142.0" x2="268" y2="142.0" class="flow" stroke="#60a5fa"/><path d="M268 136.0 l8 6 l-8 6z" fill="#60a5fa"/>
+  <g transform="translate(276,96)"><rect width="192" height="92" rx="14" fill="#60a5fa" fill-opacity="0.12" stroke="#60a5fa" stroke-width="2"/><circle cx="24" cy="31" r="6" fill="#60a5fa"/><text x="38" y="38" class="h">CI</text><text x="18" y="66" class="s">build, test, scan</text></g>
+  <line x1="474" y1="142.0" x2="496" y2="142.0" class="flow" stroke="#818cf8"/><path d="M496 136.0 l8 6 l-8 6z" fill="#818cf8"/>
+  <g transform="translate(504,96)"><rect width="192" height="92" rx="14" fill="#818cf8" fill-opacity="0.12" stroke="#818cf8" stroke-width="2"/><circle cx="24" cy="31" r="6" fill="#818cf8"/><text x="38" y="38" class="h">Registry</text><text x="18" y="66" class="s">versioned images</text></g>
+  <line x1="702" y1="142.0" x2="724" y2="142.0" class="flow" stroke="#c084fc"/><path d="M724 136.0 l8 6 l-8 6z" fill="#c084fc"/>
+  <g transform="translate(732,96)"><rect width="192" height="92" rx="14" fill="#c084fc" fill-opacity="0.12" stroke="#c084fc" stroke-width="2"/><circle cx="24" cy="31" r="6" fill="#c084fc"/><text x="38" y="38" class="h">GitOps</text><text x="18" y="66" class="s">reconcile from Git</text></g>
+  <line x1="930" y1="142.0" x2="952" y2="142.0" class="flow" stroke="#f472b6"/><path d="M952 136.0 l8 6 l-8 6z" fill="#f472b6"/>
+  <g transform="translate(960,96)"><rect width="192" height="92" rx="14" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-width="2"/><circle cx="24" cy="31" r="6" fill="#f472b6"/><text x="38" y="38" class="h">Kubernetes</text><text x="18" y="66" class="s">multi-region</text></g>
+  <g transform="translate(48,330)"><rect width="192" height="92" rx="14" fill="#fbbf24" fill-opacity="0.12" stroke="#fbbf24" stroke-width="2"/><circle cx="24" cy="31" r="6" fill="#fbbf24"/><text x="38" y="38" class="h">Edge</text><text x="18" y="66" class="s">CDN, WAF, TLS</text></g>
+  <g transform="translate(276,330)"><rect width="192" height="92" rx="14" fill="#fb923c" fill-opacity="0.12" stroke="#fb923c" stroke-width="2"/><circle cx="24" cy="31" r="6" fill="#fb923c"/><text x="38" y="38" class="h">Observability</text><text x="18" y="66" class="s">metrics, logs, alerts</text></g>
+  <g transform="translate(504,330)"><rect width="192" height="92" rx="14" fill="#4ade80" fill-opacity="0.12" stroke="#4ade80" stroke-width="2"/><circle cx="24" cy="31" r="6" fill="#4ade80"/><text x="38" y="38" class="h">Data</text><text x="18" y="66" class="s">replicas, backups</text></g>
+  <g transform="translate(732,330)"><rect width="192" height="92" rx="14" fill="#f87171" fill-opacity="0.12" stroke="#f87171" stroke-width="2"/><circle cx="24" cy="31" r="6" fill="#f87171"/><text x="38" y="38" class="h">Secrets</text><text x="18" y="66" class="s">secret store, rotation</text></g>
+  <g transform="translate(960,330)"><rect width="192" height="92" rx="14" fill="#a3e635" fill-opacity="0.12" stroke="#a3e635" stroke-width="2"/><circle cx="24" cy="31" r="6" fill="#a3e635"/><text x="38" y="38" class="h">Incidents</text><text x="18" y="66" class="s">write-ups, root cause</text></g>
+  <line x1="144.0" y1="255" x2="1056.0" y2="255" stroke="url(#rainbow)" stroke-width="3" stroke-linecap="round"/>
+  <line x1="1056.0" y1="192" x2="1056.0" y2="255" class="flow" stroke="#f472b6"/>
+  <line x1="144.0" y1="255" x2="144.0" y2="324" class="flow" stroke="#fbbf24"/><circle cx="144.0" cy="255" r="5" fill="#fbbf24"/>
+  <line x1="372.0" y1="255" x2="372.0" y2="324" class="flow" stroke="#fb923c"/><circle cx="372.0" cy="255" r="5" fill="#fb923c"/>
+  <line x1="600.0" y1="255" x2="600.0" y2="324" class="flow" stroke="#4ade80"/><circle cx="600.0" cy="255" r="5" fill="#4ade80"/>
+  <line x1="828.0" y1="255" x2="828.0" y2="324" class="flow" stroke="#f87171"/><circle cx="828.0" cy="255" r="5" fill="#f87171"/>
+  <line x1="1056.0" y1="255" x2="1056.0" y2="324" class="flow" stroke="#a3e635"/><circle cx="1056.0" cy="255" r="5" fill="#a3e635"/>
+</svg>
